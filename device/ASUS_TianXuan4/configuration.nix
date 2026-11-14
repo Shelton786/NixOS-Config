@@ -82,7 +82,7 @@
 
   nix.settings = {
     substituters = [
-      "https://mirrors.bfsu.edu.cn/nix-channels/store"
+      "https://mirrors.cernet.edu.cn/nix-channels/store"
     ];
   };
   
