@@ -43,6 +43,7 @@
   # EasyEffects 音效配置见 library/services/easyeffects
   imports = [
     ../../../library/services/easyeffects
+    ../../../library/services/obs
   ];
   
   # 通过 home.packages 安装一些常用的软件
