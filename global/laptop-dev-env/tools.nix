@@ -29,6 +29,7 @@
 
     # utils
     ripgrep # recursively searches directories for a regex pattern
+    ffmpeg-full # 全功能版，含 NVENC 硬件转码及专利编解码器
 
     # networking tools
     mtr # A network diagnostic tool
